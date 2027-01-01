@@ -26,7 +26,7 @@ RUN mkdir -p /app/data/gtfs
 # odd-numbered (non-LTS) releases included, so review those bumps rather than
 # auto-merging. Avoid :latest-slim: it stopped being rebuilt on the free tier
 # (stuck on Node 25 as of 2026-09).
-FROM cgr.dev/chainguard/node:latest@sha256:4099ba487b3ec8001387fb2f0f59d0961c4e59b386534a231ca42d85fd1960dc AS runtime
+FROM cgr.dev/chainguard/node:latest@sha256:c1308166ed3a91b2186b811aefe303719373a1f6a769a21bb2c3856baa131a84 AS runtime
 
 WORKDIR /app
 
